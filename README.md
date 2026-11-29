@@ -2,4 +2,4 @@
 
 Hello World repository for Git tutorial
 
-If you see this, then pushing definitely worked!
+If you can see this, then pushing definitely worked!
